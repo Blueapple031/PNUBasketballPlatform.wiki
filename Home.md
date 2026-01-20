@@ -7,3 +7,4 @@ Welcome to the PNUBasketballPlatform wiki!
 2. [API 명세서 요약](./API-Specs) - (백엔드 팀이 작성)
 3. [🚨 트러블 슈팅 로그](./Trouble-Shooting) - **에러 해결하면 무조건 기록!**
 4. [회의록 모음](./Meeting-Logs)
+4. [아카이브](./Archive)
